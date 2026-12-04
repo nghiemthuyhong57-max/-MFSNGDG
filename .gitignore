@@ -1,0 +1,21 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Dependencies / build output
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+.env
+.env.*
